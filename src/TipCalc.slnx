@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TipCalc.Web/TipCalc.Web.csproj" />
+  <Project Path="TipCalc/TipCalc.csproj" />
+</Solution>
